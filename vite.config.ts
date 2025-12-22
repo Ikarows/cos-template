@@ -72,16 +72,16 @@ export default defineConfig({
     host: "0.0.0.0",
     // port: 4000, // 服务端口号
     open: true, // 服务启动时是否自动打开浏览器
-    cors: true // 允许跨域
+    cors: true, // 允许跨域
 
     // 设置代理，根据我们项目实际情况配置
-    /* proxy: {
+    proxy: {
       '/api': {
         target: 'http://127.0.0.1:8000',
-        changeOrigin: true,
-        secure: false,
-        rewrite: path => path.replace(/^/api/, '')
+        changeOrigin: true, // 如果接口跨域，需要进行这个参数配置
+        secure: false, //如果是https接口需要进行此配置 
+        rewrite: (path: string) => path.replace(/^\/api/, '/api') // 将请求路径中的 `/api` 去掉
       }
-    } */
+    }
   }
 })
