@@ -1,5 +1,5 @@
 import { get, post } from '@/config/request'
 
-export const login = (p?: any) => get('/user/login', p)
+export const healthData = (p?: any) => post('/api/health-data', p)
 
-export const postDemo = (p?: any) => post('/?c=b', p)
+export const login = (p?: any) => get('/user/login', p)

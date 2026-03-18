@@ -6,4 +6,12 @@ export default [
       return { isAuth: true }
     }
   }
+
+  /*{
+    type: 'post',
+    url: '/api/health-data',
+    response: () => {
+      return { code: 0 }
+    }
+  }*/
 ]

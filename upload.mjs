@@ -10,25 +10,23 @@ spinner.start()
 const ENV = process.argv.splice(2)[0] // 获取对应环境参数
 
 const serve = {
-  dev: {
-    // 测试服务器
-    host: '', // 服务器的IP地址
+  dev: { // 本地打包文件的位置
+    host: '39.101.179.106', // 服务器的IP地址
     port: '22', // 服务器端口， 一般为 22
-    username: '', // 用户名
-    password: '', // 密码
+    username: 'root', // 用户名
+    password: '3fF5j$8%8&g$', // 密码
     // privateKey: require('fs').readFileSync('D:\\key.ppk'),
     passphrase: 'private_key_password',
-    path: '' // 项目部署的服务器目标位置
+    path: '/www/wwwroot/go_work/src/mock_wristband_demo/public' // 项目部署的服务器目标位置
   },
-  pro: {
-    // 正式服务器
-    host: '', // 服务器的IP地址
+  pro: { // 本地打包文件的位置
+    host: '39.101.179.106', // 服务器的IP地址
     port: '22', // 服务器端口， 一般为 22
-    username: '', // 用户名
-    password: '', // 密码
+    username: 'root', // 用户名
+    password: '3fF5j$8%8&g$', // 密码
     // privateKey: require('fs').readFileSync('D:\\key.ppk'),
     passphrase: 'private_key_password',
-    path: '' // 项目部署的服务器目标位置
+    path: '/www/wwwroot/go_work/src/mock_wristband_demo/public' // 项目部署的服务器目标位置
   }
 }
 

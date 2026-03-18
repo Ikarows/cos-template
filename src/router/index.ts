@@ -2,15 +2,11 @@ import { createRouter, createWebHashHistory, RouteRecordRaw } from 'vue-router'
 
 const routes: Array<RouteRecordRaw> = [
   {
-    path: '/home',
+    path: '/',
     meta: {
-      title: 'cos-template'
+      title: '智能手环模拟器'
     },
     component: () => import('@/pages/home/index.vue')
-  },
-  {
-    path: '/',
-    redirect: '/home'
   }
 ]
 

@@ -9,7 +9,8 @@ import router from '@/router'
 
 const store = auth()
 
-// axios.defaults.baseURL = process.env.VUE_APP_API_URL,
+// 使用 import.meta.env 替代 process.env 以避免 Node 类型缺失问题
+//axios.defaults.baseURL = (import.meta as any).env.VUE_APP_API_URL
 axios.defaults.timeout = 10000 // 10s
 
 // post请求头
